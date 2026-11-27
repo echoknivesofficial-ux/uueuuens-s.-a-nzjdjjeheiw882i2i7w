@@ -11,6 +11,11 @@ const PUBLIC_BASE_URL = process.env.PUBLIC_BASE_URL;
 
 const orders = new Map();
 
+// Root route
+app.get("/", (req, res) => {
+  res.send("Card2Crypto API service is running.");
+});
+
 // Health check
 app.get("/health", (req, res) => {
   res.json({ ok: true });
